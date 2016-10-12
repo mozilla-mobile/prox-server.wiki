@@ -1,8 +1,9 @@
 Development Server
+=
 
-Development server for the backend is at `https://prox-dev.moo.mx`. This is a temporary setup until something more official is up and running. Or we may keep this for development and host production on Mozilla infrastructure. To be determined.
+Development server for the backend is at `https://prox-dev.moo.mx`. This is a temporary setup until something more official is up and running. Or we may keep this for development and host production on Mozilla infrastructure. To be determined in the coming weeks.
 
-The server runs NGINX with a Let's Encrypt SSL setup and proxies to a server running on `127.0.0.1:5000`. So if you run a Flask server, which by default binds to `127.0.0.1:5000`, it should be reachable as `https://prox-dev.moo.mx`.
+The server runs *NGINX* with a *Let's Encrypt* SSL setup and proxies to a server running on `127.0.0.1:5000`. So if you run a Flask server, which by default binds to `127.0.0.1:5000`, it should be reachable as `https://prox-dev.moo.mx`.
 
 You can log in as the `prox-dev` user. Your public SSH key needs to be in `~prox-dev/.ssh/authorized_keys` for that to work. There is no fancy *WSGI* setup. Just run your app in a `tmux` session:
 
