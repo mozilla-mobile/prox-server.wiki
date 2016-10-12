@@ -13,15 +13,22 @@ $ tmux attach # Or, if tmux did not run yet, just plan 'tmux'
 $ virtualenv helloworld-env
 $ source helloworld-env/bin/activate
 (helloworld-env) $ pip install flask
+```
 
-# Create helloworld.py
+Create helloworld.py
+
+```
 from flask import Flask
 app = Flask(__name__)
 
 @app.route('/')
 def hello_world():
     return 'Hello, World!'
+```
 
+Run the flask app:
+
+```
 (helloworld-env) $ FLASK_APP=helloworld.py flask run
  * Serving Flask app "helloworld"
  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
